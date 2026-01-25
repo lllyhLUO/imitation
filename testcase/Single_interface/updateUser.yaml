@@ -1,0 +1,18 @@
+- base_info:
+    api_name: 更新用户
+    url: /dar/user/updateUser
+    method: POST
+    header:
+      Content-Type: application/x-www-form-urlencoded;charset=utf-8
+  test_case:
+    - case_name: 正常修改用户信息
+      data:
+        user_name: test_add_user
+        password: test532456
+        role_id: 89588181111112343
+        dates: '2026-2-3'
+        phone: 13467583473
+      validation:
+        - contains: { 'status_code': 200 }
+        - contains: { 'msg': '更新成功' }
+

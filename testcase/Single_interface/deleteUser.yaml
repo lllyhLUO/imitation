@@ -1,0 +1,25 @@
+- base_info:
+    api_name: 删除用户
+    url: /dar/user/deleteUser
+    method: POST
+    header:
+      Content-Type: application/x-www-form-urlencoded;charset=utf-8
+  test_case:
+    - case_name: 有效删除用户
+      data:
+        user_id: 37278279616
+      validation:
+        - contains: { 'msg': '删除成功' }
+    - case_name: 无效删除用户.userid不存在
+      data:
+        user_id: 234284638546
+      validation:
+        - contains: { 'msg': '删除失败' }
+    - case_name: 无效删除用户.userid为空
+      data:
+        user_id:
+      validation:
+        - contains: { 'msg': '删除失败' }
+    - case_name: 无效删除用户.缺少必填参数
+      validation:
+        - contains: { 'msg': '删除失败' }

@@ -1,0 +1,17 @@
+- base_info:
+    api_name: 商品列表
+    url: /coupApply/cms/goodsList
+    method: GET
+    header:
+      Content-Type: application/x-www-form-urlencoded;charset=utf-8
+#      token: ${get_extract_data(cookie)}
+  test_case:
+    - case_name: 获取商品列表
+      params:
+        msgType: getHandsetListOfCus
+        page: 1
+        size: 20
+      validation:
+        - contains: {'error_code': '0000'}
+      extract_list:
+        goods_id: $.goodsList[*].goods_id

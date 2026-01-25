@@ -1,0 +1,14 @@
+- base_info:
+    api_name: 商品详情
+    url: /coupApply/cms/productDetail
+    method: post
+    header:
+      Content-Type: application/json;charset=utf-8
+  test_case:
+    - case_name: 获取商品详情
+      json:
+        product_id: ${get_extract_data(goods_id)}
+        page: 1
+        size: 20
+      validation:
+        - contains: {'error_code': '4000'}

@@ -1,0 +1,16 @@
+- base_info:
+    api_name: 用户登录
+    url: /dar/user/login
+    method: post
+    header:
+      Content-Type: application/x-www-form-urlencoded;charset=utf-8
+  test_case:
+    - case_name: 用户名和密码正确登录验证
+      data:
+        user_name: test01
+        password: admin
+      validation:
+        - contains: { 'error_code': none}
+        - eq: { 'msg': '登录成功' }
+      extract:
+        token: $.token

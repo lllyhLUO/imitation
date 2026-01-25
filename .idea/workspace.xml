@@ -1,0 +1,285 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="4b77040a-2153-4787-8f32-b27c92b89a13" name="更改" comment="0.0.7 登录，新增用户都成功了">
+      <change afterPath="$PROJECT_DIR$/mock_server/data/mockdata/productDetail.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/testcase/ProductManager/getProductList.yaml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/testcase/ProductManager/productDetail.yaml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/testcase/ProductManager/test_productList.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/testcase/Single_interface/deleteUser.yaml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/testcase/Single_interface/queryUser.yaml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/testcase/Single_interface/updateUser.yaml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/common/assertions.py" beforeDir="false" afterPath="$PROJECT_DIR$/common/assertions.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/common/sendrequest.py" beforeDir="false" afterPath="$PROJECT_DIR$/common/sendrequest.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/conf/config.ini" beforeDir="false" afterPath="$PROJECT_DIR$/conf/config.ini" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/conf/setting.py" beforeDir="false" afterPath="$PROJECT_DIR$/conf/setting.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/mock_server/api_server/base/flask_service.py" beforeDir="false" afterPath="$PROJECT_DIR$/mock_server/api_server/base/flask_service.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/run.py" beforeDir="false" afterPath="$PROJECT_DIR$/run.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/testcase/Single_interface/addUser.yaml" beforeDir="false" afterPath="$PROJECT_DIR$/testcase/Single_interface/addUser.yaml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/testcase/Single_interface/test_debug_api.py" beforeDir="false" afterPath="$PROJECT_DIR$/testcase/Single_interface/test_debug_api.py" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Python Script" />
+      </list>
+    </option>
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 0
+}</component>
+  <component name="ProjectId" id="38c6MDHz99znf8aNs0N7DVphE24" />
+  <component name="ProjectLevelVcsManager">
+    <ConfirmationsSetting value="2" id="Add" />
+  </component>
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "Python 测试.Python 测试 (test_debug_api.py 内).executor": "Run",
+    "Python 测试.test_debug_api.TestUserManager 的 Python 测试.executor": "Run",
+    "Python 测试.test_debug_api.TestUserManager.test_add_user 的 Python 测试.executor": "Run",
+    "Python 测试.test_debug_api.TestUserManager.test_delete_user 的 Python 测试.executor": "Run",
+    "Python 测试.test_debug_api.TestUserManager.test_update_user 的 Python 测试.executor": "Run",
+    "Python.conftest.executor": "Run",
+    "Python.flask_service.executor": "Run",
+    "Python.run.executor": "Run",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "git-widget-placeholder": "master",
+    "last_opened_file_path": "F:/codePython/autoTest/imitation/mock_server/data/mockdata",
+    "settings.editor.selected.configurable": "com.jetbrains.python.configuration.PyActiveSdkModuleConfigurable"
+  }
+}]]></component>
+  <component name="RecentsManager">
+    <key name="CopyFile.RECENT_KEYS">
+      <recent name="F:\codePython\autoTest\imitation\mock_server\data\mockdata" />
+    </key>
+  </component>
+  <component name="RunManager" selected="Python.run">
+    <configuration name="conftest" type="PythonConfigurationType" factoryName="Python" temporary="true" nameIsGenerated="true">
+      <module name="imitation" />
+      <option name="ENV_FILES" value="" />
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <envs>
+        <env name="PYTHONUNBUFFERED" value="1" />
+      </envs>
+      <option name="SDK_HOME" value="" />
+      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$/testcase" />
+      <option name="IS_MODULE_SDK" value="true" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <option name="SCRIPT_NAME" value="$PROJECT_DIR$/testcase/conftest.py" />
+      <option name="PARAMETERS" value="" />
+      <option name="SHOW_COMMAND_LINE" value="false" />
+      <option name="EMULATE_TERMINAL" value="false" />
+      <option name="MODULE_MODE" value="false" />
+      <option name="REDIRECT_INPUT" value="false" />
+      <option name="INPUT_FILE" value="" />
+      <method v="2" />
+    </configuration>
+    <configuration name="flask_service" type="PythonConfigurationType" factoryName="Python" temporary="true" nameIsGenerated="true">
+      <module name="imitation" />
+      <option name="ENV_FILES" value="" />
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <envs>
+        <env name="PYTHONUNBUFFERED" value="1" />
+      </envs>
+      <option name="SDK_HOME" value="" />
+      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$/mock_server/api_server/base" />
+      <option name="IS_MODULE_SDK" value="true" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <option name="SCRIPT_NAME" value="$PROJECT_DIR$/mock_server/api_server/base/flask_service.py" />
+      <option name="PARAMETERS" value="" />
+      <option name="SHOW_COMMAND_LINE" value="false" />
+      <option name="EMULATE_TERMINAL" value="false" />
+      <option name="MODULE_MODE" value="false" />
+      <option name="REDIRECT_INPUT" value="false" />
+      <option name="INPUT_FILE" value="" />
+      <method v="2" />
+    </configuration>
+    <configuration name="run" type="PythonConfigurationType" factoryName="Python" temporary="true" nameIsGenerated="true">
+      <module name="imitation" />
+      <option name="ENV_FILES" value="" />
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <envs>
+        <env name="PYTHONUNBUFFERED" value="1" />
+      </envs>
+      <option name="SDK_HOME" value="" />
+      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$" />
+      <option name="IS_MODULE_SDK" value="true" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <option name="SCRIPT_NAME" value="$PROJECT_DIR$/run.py" />
+      <option name="PARAMETERS" value="" />
+      <option name="SHOW_COMMAND_LINE" value="false" />
+      <option name="EMULATE_TERMINAL" value="false" />
+      <option name="MODULE_MODE" value="false" />
+      <option name="REDIRECT_INPUT" value="false" />
+      <option name="INPUT_FILE" value="" />
+      <method v="2" />
+    </configuration>
+    <configuration name="test_debug_api.TestUserManager.test_delete_user 的 Python 测试" type="tests" factoryName="Autodetect" temporary="true" nameIsGenerated="true">
+      <module name="imitation" />
+      <option name="ENV_FILES" value="" />
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <option name="SDK_HOME" value="" />
+      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$/testcase/Single_interface" />
+      <option name="IS_MODULE_SDK" value="true" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <option name="_new_additionalArguments" value="&quot;&quot;" />
+      <option name="_new_target" value="&quot;test_debug_api.TestUserManager.test_delete_user&quot;" />
+      <option name="_new_targetType" value="&quot;PYTHON&quot;" />
+      <method v="2" />
+    </configuration>
+    <configuration name="test_debug_api.TestUserManager.test_update_user 的 Python 测试" type="tests" factoryName="Autodetect" temporary="true" nameIsGenerated="true">
+      <module name="imitation" />
+      <option name="ENV_FILES" value="" />
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <option name="SDK_HOME" value="" />
+      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$/testcase/Single_interface" />
+      <option name="IS_MODULE_SDK" value="true" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <option name="_new_additionalArguments" value="&quot;&quot;" />
+      <option name="_new_target" value="&quot;test_debug_api.TestUserManager.test_update_user&quot;" />
+      <option name="_new_targetType" value="&quot;PYTHON&quot;" />
+      <method v="2" />
+    </configuration>
+    <recent_temporary>
+      <list>
+        <item itemvalue="Python.run" />
+        <item itemvalue="Python 测试.test_debug_api.TestUserManager.test_update_user 的 Python 测试" />
+        <item itemvalue="Python.flask_service" />
+        <item itemvalue="Python 测试.test_debug_api.TestUserManager.test_delete_user 的 Python 测试" />
+        <item itemvalue="Python.conftest" />
+      </list>
+    </recent_temporary>
+  </component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-python-sdk-890ed5b35930-d9c5bdb153f4-com.jetbrains.pycharm.pro.sharedIndexes.bundled-PY-251.23774.444" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="默认任务">
+      <changelist id="4b77040a-2153-4787-8f32-b27c92b89a13" name="更改" comment="" />
+      <created>1769086461682</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1769086461682</updated>
+    </task>
+    <task id="LOCAL-00001" summary="第一版">
+      <option name="closed" value="true" />
+      <created>1769354585294</created>
+      <option name="number" value="00001" />
+      <option name="presentableId" value="LOCAL-00001" />
+      <option name="project" value="LOCAL" />
+      <updated>1769354585294</updated>
+    </task>
+    <task id="LOCAL-00002" summary="0.0.1">
+      <option name="closed" value="true" />
+      <created>1769355613835</created>
+      <option name="number" value="00002" />
+      <option name="presentableId" value="LOCAL-00002" />
+      <option name="project" value="LOCAL" />
+      <updated>1769355613835</updated>
+    </task>
+    <task id="LOCAL-00003" summary="0.0.2">
+      <option name="closed" value="true" />
+      <created>1769429324151</created>
+      <option name="number" value="00003" />
+      <option name="presentableId" value="LOCAL-00003" />
+      <option name="project" value="LOCAL" />
+      <updated>1769429324151</updated>
+    </task>
+    <task id="LOCAL-00004" summary="0.0.3">
+      <option name="closed" value="true" />
+      <created>1769608514497</created>
+      <option name="number" value="00004" />
+      <option name="presentableId" value="LOCAL-00004" />
+      <option name="project" value="LOCAL" />
+      <updated>1769608514497</updated>
+    </task>
+    <task id="LOCAL-00005" summary="0.0.4">
+      <option name="closed" value="true" />
+      <created>1769842599740</created>
+      <option name="number" value="00005" />
+      <option name="presentableId" value="LOCAL-00005" />
+      <option name="project" value="LOCAL" />
+      <updated>1769842599740</updated>
+    </task>
+    <task id="LOCAL-00006" summary="0.0.5">
+      <option name="closed" value="true" />
+      <created>1769874017654</created>
+      <option name="number" value="00006" />
+      <option name="presentableId" value="LOCAL-00006" />
+      <option name="project" value="LOCAL" />
+      <updated>1769874017654</updated>
+    </task>
+    <task id="LOCAL-00007" summary="0.0.5">
+      <option name="closed" value="true" />
+      <created>1770041156486</created>
+      <option name="number" value="00007" />
+      <option name="presentableId" value="LOCAL-00007" />
+      <option name="project" value="LOCAL" />
+      <updated>1770041156486</updated>
+    </task>
+    <task id="LOCAL-00008" summary="0.0.7 登录，新增用户都成功了">
+      <option name="closed" value="true" />
+      <created>1770280185111</created>
+      <option name="number" value="00008" />
+      <option name="presentableId" value="LOCAL-00008" />
+      <option name="project" value="LOCAL" />
+      <updated>1770280185111</updated>
+    </task>
+    <option name="localTasksCounter" value="9" />
+    <servers />
+  </component>
+  <component name="Vcs.Log.Tabs.Properties">
+    <option name="TAB_STATES">
+      <map>
+        <entry key="MAIN">
+          <value>
+            <State />
+          </value>
+        </entry>
+      </map>
+    </option>
+  </component>
+  <component name="VcsManagerConfiguration">
+    <MESSAGE value="第一版" />
+    <MESSAGE value="0.0.1" />
+    <MESSAGE value="0.0.2" />
+    <MESSAGE value="0.0.3" />
+    <MESSAGE value="0.0.4" />
+    <MESSAGE value="0.0.6初步实现" />
+    <MESSAGE value="0.0.5" />
+    <MESSAGE value="0.0.7 登录，新增用户都成功了" />
+    <option name="LAST_COMMIT_MESSAGE" value="0.0.7 登录，新增用户都成功了" />
+  </component>
+</project>

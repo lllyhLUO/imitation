@@ -1,0 +1,51 @@
+- base_info:
+    api_name: 新增用户
+    url: /dar/user/addUser
+    method: POST
+    header:
+      Content-Type: application/x-www-form-urlencoded;charset=UTF-8
+  test_case:
+    - case_name: 正常新增用户
+      data:
+        user_name: test01
+        password: admin
+        role_id: 1231523
+        dates: '2026-2-1'
+        phone: 15453454323
+        token: ${get_extract_data(token)}
+      validation:
+        - contains: { 'status_code': 200 }
+        - contains: { 'msg': '新增成功' }
+    - case_name: 无效新增-缺少token
+      data:
+        user_name: testadduser
+        password: test24523
+        role_id: 124456
+        dates: '2026-2-2'
+        phone: 15243564322
+        token:
+      validation:
+        - contains: { 'status_code': 200 }
+        - contains: { 'msg': '新增失败' }
+    - case_name: 无效新增+缺少必填参数userame
+      data:
+        password: test5352
+        role_id: 14236432
+        dates: '2026-2-2'
+        phone: 12463534235
+        token:
+      validation:
+        - contains: { 'status_code': 200 }
+        - contains: { 'msg': '新增失败' }
+    - case_name: 无效新增-缺少必填参数role_id
+      data:
+        user_name: testadduser
+        password: test4256234
+        dates: '2026-2-2'
+        phone: 16435346234
+        token:
+      validation:
+        - contains: { 'status_code': 200 }
+        - contains: {
+                      'msg': '新增失败'
+        }
